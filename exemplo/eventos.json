@@ -1,0 +1,39 @@
+{
+  "eventos": [
+    {
+      "etapa": "commit",
+      "ator": "marina.dev",
+      "em": "2026-12-16T08:12:00-03:00",
+      "artefato": "loja-api",
+      "detalhe": "commit a1b2c3d na branch main (42 arquivos)"
+    },
+    {
+      "etapa": "build",
+      "ator": "ci-runner-03",
+      "em": "2026-12-16T08:14:31-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "build hermético, lockfile congelado"
+    },
+    {
+      "etapa": "teste",
+      "ator": "ci-runner-03",
+      "em": "2026-12-16T08:19:02-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "318 testes, 0 falhas, cobertura 87%"
+    },
+    {
+      "etapa": "artefato",
+      "ator": "assinador-local",
+      "em": "2026-12-16T08:20:10-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "sha256 do pacote registrado e assinado"
+    },
+    {
+      "etapa": "publicacao",
+      "ator": "marina.dev",
+      "em": "2026-12-16T08:22:47-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "publicado no registro interno v1.4.2"
+    }
+  ]
+}

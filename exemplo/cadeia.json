@@ -1,0 +1,54 @@
+{
+  "cadeia": [
+    {
+      "indice": 0,
+      "etapa": "commit",
+      "ator": "marina.dev",
+      "em": "2026-12-16T08:12:00-03:00",
+      "artefato": "loja-api",
+      "detalhe": "commit a1b2c3d na branch main (42 arquivos)",
+      "anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "2b1545e754ae3fdae2b4b08cbfa7a3f8f9429b36b21a9deb8ccd44057538cf3c"
+    },
+    {
+      "indice": 1,
+      "etapa": "build",
+      "ator": "ci-runner-03",
+      "em": "2026-12-16T08:14:31-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "build hermético, lockfile congelado",
+      "anterior": "2b1545e754ae3fdae2b4b08cbfa7a3f8f9429b36b21a9deb8ccd44057538cf3c",
+      "hash": "d10eebcfc2c92a7648c2c62fc96cfc5df5650374d6cd5aa6091f172dbf926be5"
+    },
+    {
+      "indice": 2,
+      "etapa": "teste",
+      "ator": "ci-runner-03",
+      "em": "2026-12-16T08:19:02-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "318 testes, 0 falhas, cobertura 87%",
+      "anterior": "d10eebcfc2c92a7648c2c62fc96cfc5df5650374d6cd5aa6091f172dbf926be5",
+      "hash": "b82e18147af7947a1e36cd5848bc5b29a4e780717de725f575e384c51f39eb40"
+    },
+    {
+      "indice": 3,
+      "etapa": "artefato",
+      "ator": "assinador-local",
+      "em": "2026-12-16T08:20:10-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "sha256 do pacote registrado e assinado",
+      "anterior": "b82e18147af7947a1e36cd5848bc5b29a4e780717de725f575e384c51f39eb40",
+      "hash": "ee25988fc80c6f507d66aa8e021bb0de8e03bfd28c9976c9ff1e5a419256c2c4"
+    },
+    {
+      "indice": 4,
+      "etapa": "publicacao",
+      "ator": "marina.dev",
+      "em": "2026-12-16T08:22:47-03:00",
+      "artefato": "loja-api-1.4.2.tar.gz",
+      "detalhe": "publicado no registro interno v1.4.2",
+      "anterior": "ee25988fc80c6f507d66aa8e021bb0de8e03bfd28c9976c9ff1e5a419256c2c4",
+      "hash": "7b5050759b61eb81bc1b1047196474756b5be13adae7dcb332f9c136991d5c84"
+    }
+  ]
+}
